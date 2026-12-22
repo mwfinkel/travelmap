@@ -1,0 +1,9 @@
+# Getestet mit Python 3.11
+streamlit==1.50.0
+streamlit-folium==0.28.1
+streamlit-pdf==1.0.8        # 2.x braucht streamlit >= 1.51
+folium==1.0.0
+xyzservices==2026.9.1
+geopandas==0.14.1
+fiona==1.9.4.post1          # fiona >= 1.10 passt nicht zu geopandas < 0.14.4
+Pillow==10.0.0

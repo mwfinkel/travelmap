@@ -1,0 +1,6 @@
+# Geheimnisse
+api_keys.ini
+.streamlit/secrets.toml
+
+# Python
+__pycache__/
