@@ -6,4 +6,8 @@ folium==1.0.0
 xyzservices==2026.9.1
 geopandas==0.14.1
 fiona==1.9.4.post1          # fiona >= 1.10 passt nicht zu geopandas < 0.14.4
+numpy==1.26.4               # numpy 2.x passt nicht zu geopandas 0.14.1
+pandas==2.3.3
+shapely==2.0.1
+pyproj==3.6.0
 Pillow==10.0.0
