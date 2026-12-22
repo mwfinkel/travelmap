@@ -10,4 +10,5 @@ numpy==1.26.4               # numpy 2.x passt nicht zu geopandas 0.14.1
 pandas==2.3.3
 shapely==2.0.1
 pyproj==3.6.0
+pyarrow==22.0.0             # für Custom Components (Karte, Foto, PDF); getestet mit numpy 1.26.4
 Pillow==10.0.0
